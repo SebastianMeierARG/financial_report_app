@@ -1,0 +1,14 @@
+google-generativeai>=0.8
+gradio
+faiss-cpu
+pymupdf
+sentence-transformers
+numpy
+scikit-learn
+python-dotenv
+requests
+tqdm
+langchain>=0.0.208
+rouge_score
+fitz
+ipykernel

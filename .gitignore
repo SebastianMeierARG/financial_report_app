@@ -1,0 +1,6 @@
+.env
+.gradio/
+__pycache__/
+excel_files/
+pdf_files/
+.ipynb_checkpoints/

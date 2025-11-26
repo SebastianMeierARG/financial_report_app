@@ -1,6 +1,14 @@
+# Ignore .env file
 .env
-.gradio/
+
+# Ignore data files
+data/
+*.DS_Store
+.ipynb_checkpoints
+
+# Ignore Python cache
 __pycache__/
-excel_files/
-pdf_files/
-.ipynb_checkpoints/
+*.pyc
+
+# Ignore log files
+*.log
